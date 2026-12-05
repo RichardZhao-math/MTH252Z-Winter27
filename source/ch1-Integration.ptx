@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch1-Integration" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Integration</title>
+
+  <!-- include sections -->
+  <xi:include href="sec11-ApproximatingArea.ptx" />
+  <xi:include href="sec12-DefiniteIntegral.ptx" />
+  <xi:include href="sec410-Antiderivatives.ptx" />
+  <xi:include href="sec13-FTC.ptx" />
+  <xi:include href="sec14-NetChange.ptx" />
+  <xi:include href="sec15-uSub.ptx" />
+  <xi:include href="sec17-InverseTrigIntegrals.ptx" />
+
+</chapter>
